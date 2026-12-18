@@ -56,7 +56,7 @@ MPU6050 mpu6050(Wire);
 
 #define ESC_CALIB_LOW  MINCOMMAND
 #define ESC_CALIB_HIGH 2000
-#define ESC_CALIB_CANNOT_FLY
+//#define ESC_CALIB_CANNOT_FLY
 
 /*********** Varialbles *****************/
 static uint8_t MODE = 0;         // 비행모드 선택  ->  0 : Gyro Only ( Acro ) 모드,   Angle ( Attitude, Auto Level ) 모드   
