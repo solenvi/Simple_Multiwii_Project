@@ -1,5 +1,6 @@
 
 /*
+  MultiWiiCopter by Alexandre Dubus
   Modified & Simplified MultiWii version  by John Lee, April 2023
   Stable Code only for Arduino Nano, MPU-6050, RadioLink R8FM PPM Rx & T8S PPM Tx 
   1306 BLDC Motor, 15A 4-in-1 ESC, 3S LiPo, 3045 Prop in QuadX Frame
