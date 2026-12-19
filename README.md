@@ -1,6 +1,6 @@
 # Simple_Multiwii_Project
 
-  Multiwii 코드를 가능한 최대로 단순화 시켜 정리한, Quad Copter 코드.
+  Multiwii 코드를 가능한 최대로 단순화 시켜 정리한 Quad Copter 코드.
   
   Gyro와 ACC 만 사용.
   이 코드는 MPU6050_tockn 과 PPM 라이브러리가 포함되어야 정상 작동함.
