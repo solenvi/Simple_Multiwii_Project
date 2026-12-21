@@ -1,6 +1,6 @@
 # Simple_Multiwii_Project
 
-  Multiwii 코드를 가능한 최대로 단순화 시켜 정리한 Quad Copter 코드.
+  Multiwii 코드를 가능한 최대로 버그없이 단순화 시켜 정리한 Quad Copter 코드.
   
   Gyro와 ACC 만 사용.
   이 코드는 MPU6050_tockn 과 PPM 라이브러리가 포함되어야 정상 작동함.
@@ -13,11 +13,11 @@
 | 파일 | 설명 |
 |---|---|
 | `MultiWii_Test_5_FB15.ino` | 기존 안정 버전 |
-| `MultiWii_Test_5_FB15_v2.ino` | 코드 정리, 버그 수정, 상보필터 재작성 버전 ( **비행 시험 전** ) |
+| `MultiWii_Test_5_FB15_v2.ino` | 코드 정리, 버그 수정, 상보필터 재작성 버전 ( **비행 시험 완료** ) |
 
 ## MultiWii_Test_5_FB15_v2.ino
 
-> 아직 비행 시험을 하지 않은 코드. 첫 시험은 반드시 프로펠러를 제거하고 진행할 것.
+> 비행 시험을 통과한 코드.
 > Arduino IDE 에서 열면 같은 이름의 폴더를 만들라고 묻는데, 확인을 누르면 됨.
 
 ### 버그 수정
